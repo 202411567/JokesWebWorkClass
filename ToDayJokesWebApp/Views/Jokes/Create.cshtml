@@ -1,0 +1,48 @@
+﻿@model ToDayJokesWebApp.Models.Jokes
+
+@{
+    ViewData["Title"] = "Create Joke";
+}
+
+<h1>Create Joke</h1>
+
+<h4>Add a new joke</h4>
+<hr />
+
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Create" method="post">
+
+            <!-- Validation Summary -->
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <!-- Joke Question -->
+            <div class="form-group mb-3">
+                <label asp-for="JokeQuestion" class="form-label"></label>
+                <input asp-for="JokeQuestion" class="form-control" placeholder="Enter joke question..." />
+                <span asp-validation-for="JokeQuestion" class="text-danger"></span>
+            </div>
+
+            <!-- Joke Answer -->
+            <div class="form-group mb-3">
+                <label asp-for="JokeAnswer" class="form-label"></label>
+                <input asp-for="JokeAnswer" class="form-control" placeholder="Enter joke answer..." />
+                <span asp-validation-for="JokeAnswer" class="text-danger"></span>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="form-group">
+                <button type="submit" class="btn btn-primary">Create</button>
+                <a asp-action="Index" class="btn btn-secondary">Back</a>
+            </div>
+
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <!-- Validation Scripts -->
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

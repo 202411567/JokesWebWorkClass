@@ -1,0 +1,141 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Desktop\\ASP.NET PRACTISE\\ToDayJokesWebApp\\ToDayJokesWebApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F50337EC-FC6D-7251-6901-7B7AF8BF68AD}|ToDayJokesWebApp\\ToDayJokesWebApp.csproj|c:\\users\\administrator\\desktop\\asp.net practise\\todayjokeswebapp\\todayjokeswebapp\\todayjokeswebapp\\controllers\\jokescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F50337EC-FC6D-7251-6901-7B7AF8BF68AD}|ToDayJokesWebApp\\ToDayJokesWebApp.csproj|solutionrelative:todayjokeswebapp\\controllers\\jokescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F50337EC-FC6D-7251-6901-7B7AF8BF68AD}|ToDayJokesWebApp\\ToDayJokesWebApp.csproj|c:\\users\\administrator\\desktop\\asp.net practise\\todayjokeswebapp\\todayjokeswebapp\\todayjokeswebapp\\views\\jokes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F50337EC-FC6D-7251-6901-7B7AF8BF68AD}|ToDayJokesWebApp\\ToDayJokesWebApp.csproj|solutionrelative:todayjokeswebapp\\views\\jokes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F50337EC-FC6D-7251-6901-7B7AF8BF68AD}|ToDayJokesWebApp\\ToDayJokesWebApp.csproj|c:\\users\\administrator\\desktop\\asp.net practise\\todayjokeswebapp\\todayjokeswebapp\\todayjokeswebapp\\views\\jokes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F50337EC-FC6D-7251-6901-7B7AF8BF68AD}|ToDayJokesWebApp\\ToDayJokesWebApp.csproj|solutionrelative:todayjokeswebapp\\views\\jokes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F50337EC-FC6D-7251-6901-7B7AF8BF68AD}|ToDayJokesWebApp\\ToDayJokesWebApp.csproj|c:\\users\\administrator\\desktop\\asp.net practise\\todayjokeswebapp\\todayjokeswebapp\\todayjokeswebapp\\models\\jokes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F50337EC-FC6D-7251-6901-7B7AF8BF68AD}|ToDayJokesWebApp\\ToDayJokesWebApp.csproj|solutionrelative:todayjokeswebapp\\models\\jokes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F50337EC-FC6D-7251-6901-7B7AF8BF68AD}|ToDayJokesWebApp\\ToDayJokesWebApp.csproj|c:\\users\\administrator\\desktop\\asp.net practise\\todayjokeswebapp\\todayjokeswebapp\\todayjokeswebapp\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F50337EC-FC6D-7251-6901-7B7AF8BF68AD}|ToDayJokesWebApp\\ToDayJokesWebApp.csproj|solutionrelative:todayjokeswebapp\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F50337EC-FC6D-7251-6901-7B7AF8BF68AD}|ToDayJokesWebApp\\ToDayJokesWebApp.csproj|c:\\users\\administrator\\desktop\\asp.net practise\\todayjokeswebapp\\todayjokeswebapp\\todayjokeswebapp\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F50337EC-FC6D-7251-6901-7B7AF8BF68AD}|ToDayJokesWebApp\\ToDayJokesWebApp.csproj|solutionrelative:todayjokeswebapp\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F50337EC-FC6D-7251-6901-7B7AF8BF68AD}|ToDayJokesWebApp\\ToDayJokesWebApp.csproj|c:\\users\\administrator\\desktop\\asp.net practise\\todayjokeswebapp\\todayjokeswebapp\\todayjokeswebapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F50337EC-FC6D-7251-6901-7B7AF8BF68AD}|ToDayJokesWebApp\\ToDayJokesWebApp.csproj|solutionrelative:todayjokeswebapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\ASP.NET PRACTISE\\ToDayJokesWebApp\\ToDayJokesWebApp\\ToDayJokesWebApp\\Views\\Jokes\\Index.cshtml",
+              "RelativeDocumentMoniker": "ToDayJokesWebApp\\Views\\Jokes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\ASP.NET PRACTISE\\ToDayJokesWebApp\\ToDayJokesWebApp\\ToDayJokesWebApp\\Views\\Jokes\\Index.cshtml",
+              "RelativeToolTip": "ToDayJokesWebApp\\Views\\Jokes\\Index.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-20T17:17:01.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\ASP.NET PRACTISE\\ToDayJokesWebApp\\ToDayJokesWebApp\\ToDayJokesWebApp\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ToDayJokesWebApp\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\ASP.NET PRACTISE\\ToDayJokesWebApp\\ToDayJokesWebApp\\ToDayJokesWebApp\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ToDayJokesWebApp\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T16:50:34.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Comment.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\ASP.NET PRACTISE\\ToDayJokesWebApp\\ToDayJokesWebApp\\ToDayJokesWebApp\\Models\\Comment.cs",
+              "RelativeDocumentMoniker": "ToDayJokesWebApp\\Models\\Comment.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\ASP.NET PRACTISE\\ToDayJokesWebApp\\ToDayJokesWebApp\\ToDayJokesWebApp\\Models\\Comment.cs",
+              "RelativeToolTip": "ToDayJokesWebApp\\Models\\Comment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T16:34:08.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\ASP.NET PRACTISE\\ToDayJokesWebApp\\ToDayJokesWebApp\\ToDayJokesWebApp\\Views\\Jokes\\Details.cshtml",
+              "RelativeDocumentMoniker": "ToDayJokesWebApp\\Views\\Jokes\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\ASP.NET PRACTISE\\ToDayJokesWebApp\\ToDayJokesWebApp\\ToDayJokesWebApp\\Views\\Jokes\\Details.cshtml",
+              "RelativeToolTip": "ToDayJokesWebApp\\Views\\Jokes\\Details.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-20T09:14:31.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "JokesController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\ASP.NET PRACTISE\\ToDayJokesWebApp\\ToDayJokesWebApp\\ToDayJokesWebApp\\Controllers\\JokesController.cs",
+              "RelativeDocumentMoniker": "ToDayJokesWebApp\\Controllers\\JokesController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\ASP.NET PRACTISE\\ToDayJokesWebApp\\ToDayJokesWebApp\\ToDayJokesWebApp\\Controllers\\JokesController.cs",
+              "RelativeToolTip": "ToDayJokesWebApp\\Controllers\\JokesController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAuwGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T08:48:22.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Jokes.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\ASP.NET PRACTISE\\ToDayJokesWebApp\\ToDayJokesWebApp\\ToDayJokesWebApp\\Models\\Jokes.cs",
+              "RelativeDocumentMoniker": "ToDayJokesWebApp\\Models\\Jokes.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\ASP.NET PRACTISE\\ToDayJokesWebApp\\ToDayJokesWebApp\\ToDayJokesWebApp\\Models\\Jokes.cs",
+              "RelativeToolTip": "ToDayJokesWebApp\\Models\\Jokes.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAcwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T09:23:52.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\ASP.NET PRACTISE\\ToDayJokesWebApp\\ToDayJokesWebApp\\ToDayJokesWebApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ToDayJokesWebApp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\ASP.NET PRACTISE\\ToDayJokesWebApp\\ToDayJokesWebApp\\ToDayJokesWebApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ToDayJokesWebApp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-02T09:23:12.826Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
